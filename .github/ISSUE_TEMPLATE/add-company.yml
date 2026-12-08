@@ -1,0 +1,28 @@
+name: Add or fix a company
+description: Suggest a company for the registry, or correct its contact details
+title: "registry: add <company>"
+labels: ["registry", "good first issue"]
+body:
+  - type: input
+    id: name
+    attributes:
+      label: Company name
+    validations:
+      required: true
+  - type: input
+    id: privacy_url
+    attributes:
+      label: Privacy policy URL
+      placeholder: https://
+    validations:
+      required: true
+  - type: input
+    id: contact
+    attributes:
+      label: Official privacy contact (email or request form)
+      description: Only contacts the company publishes itself. Never a staff member's personal email.
+  - type: textarea
+    id: notes
+    attributes:
+      label: Tips for other users
+      description: e.g. "account deletion is in Settings > Privacy", "they ask for ID"
