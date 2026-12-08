@@ -1,0 +1,32 @@
+[
+  {
+    "name": "thorough reply",
+    "reply": "Thank you for your request. Your personal data has been permanently deleted from our systems. Copies in our backups are overwritten within 30 days. We have notified our processors and third parties of your request. We retain your invoices for 6 years to meet our legal obligation to HMRC.",
+    "expected": {"deletion_confirmed": "ok", "backups": "ok", "third_parties": "ok", "retention": "ok"},
+    "score": 100
+  },
+  {
+    "name": "vague promise",
+    "reply": "We have received your request and your data will be deleted. Some information may remain in backups. We may retain certain data where we have legitimate interests.",
+    "expected": {"deletion_confirmed": "warn", "backups": "warn", "retention": "warn", "third_parties": "missing"},
+    "score": 38
+  },
+  {
+    "name": "refusal with passport demand",
+    "reply": "Before we can proceed please send a copy of your passport. We are unable to comply with this request at this time.",
+    "expected": {"deletion_confirmed": "missing", "backups": "missing", "third_parties": "missing", "identity_check": "warn", "refusal": "missing"},
+    "score": 10
+  },
+  {
+    "name": "anonymised data",
+    "reply": "Your account has been deleted. Aggregated statistics derived from your activity are anonymised and kept. Our partners have been informed.",
+    "expected": {"deletion_confirmed": "ok", "anonymisation": "warn", "third_parties": "ok", "backups": "missing"},
+    "score": 63
+  },
+  {
+    "name": "refusal mentioning the ICO",
+    "reply": "We consider this request manifestly unfounded. You have the right to complain to the Information Commissioner.",
+    "expected": {"refusal": "warn", "deletion_confirmed": "missing"},
+    "score": 13
+  }
+]
