@@ -12,6 +12,8 @@
   <img src="https://img.shields.io/badge/license-MIT-blue?style=for-the-badge" alt="MIT" />
 </p>
 
+<p align="center"><img src="docs/screenshot.webp" width="820" alt="Writing a GDPR erasure request in the erasure web app" /></p>
+
 ## Why
 
 Under UK and EU GDPR you can ask any company to **delete** your personal data (Article 17) or **send you a copy** of it (Article 15), and they must answer within one month. In practice, people don't know who to write to, what to say, when the deadline is, or whether the reply they get back actually answers the question.
