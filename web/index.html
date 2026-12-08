@@ -1,0 +1,121 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1" />
+  <title>erasure: take your data back</title>
+  <meta name="description" content="Send GDPR erasure and access requests, track the legal deadlines and audit company replies. Runs entirely in your browser." />
+  <link rel="icon" href="data:image/svg+xml,<svg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 100 100'><text y='.9em' font-size='90'>👻</text></svg>" />
+  <link rel="stylesheet" href="style.css" />
+</head>
+<body>
+  <div class="grain" aria-hidden="true"></div>
+
+  <header class="hero">
+    <nav class="top">
+      <span class="logo">erasure<span class="cursor">_</span></span>
+      <a class="gh" href="https://github.com/noumxan/erasure" target="_blank" rel="noopener">★ GitHub</a>
+    </nav>
+    <h1>Companies keep your data.<br /><span class="fade">Make them delete it.</span></h1>
+    <p class="lede">
+      Write a GDPR erasure or access request in seconds, track the one-month legal deadline,
+      and check whether their reply actually answers you.
+    </p>
+    <p class="local">🔒 Everything stays on this device. No account, no server, no tracking.</p>
+  </header>
+
+  <main>
+    <div class="tabs" role="tablist">
+      <button role="tab" aria-selected="true" data-tab="request">1 · Write request</button>
+      <button role="tab" aria-selected="false" data-tab="tracker">2 · Track deadlines <span id="open-count" class="pill" hidden></span></button>
+      <button role="tab" aria-selected="false" data-tab="audit">3 · Audit reply</button>
+    </div>
+
+    <!-- REQUEST -->
+    <section id="tab-request" class="panel" role="tabpanel">
+      <div class="grid">
+        <form id="request-form" class="card" autocomplete="on">
+          <label>Company
+            <input id="company-search" list="company-list" placeholder="Search e.g. Instagram, Spotify…" required />
+            <datalist id="company-list"></datalist>
+          </label>
+          <div id="company-info" class="company-info" hidden></div>
+
+          <fieldset class="seg">
+            <legend>Request type</legend>
+            <label><input type="radio" name="type" value="erasure" checked /> Delete my data <small>Art. 17</small></label>
+            <label><input type="radio" name="type" value="access" /> Send me my data <small>Art. 15</small></label>
+          </fieldset>
+
+          <label>Your full name <input id="full-name" autocomplete="name" required /></label>
+          <label>Email linked to your account <input id="email" type="email" autocomplete="email" required /></label>
+          <label>Other identifiers <span class="hint">(optional, one per line: username, phone, customer number)</span>
+            <textarea id="identifiers" rows="2"></textarea>
+          </label>
+          <button class="primary" type="submit">Generate letter →</button>
+        </form>
+
+        <div class="card letter-card">
+          <div class="letter-head">
+            <h2>Your letter</h2>
+            <div class="actions">
+              <button id="copy-letter" disabled>Copy</button>
+              <a id="mail-letter" class="btn" aria-disabled="true">Open in email</a>
+              <button id="track-letter" class="primary" disabled>Track deadline</button>
+            </div>
+          </div>
+          <pre id="letter" class="letter placeholder">Fill in the form and your letter appears here.</pre>
+        </div>
+      </div>
+    </section>
+
+    <!-- TRACKER -->
+    <section id="tab-tracker" class="panel" role="tabpanel" hidden>
+      <div class="card">
+        <div class="tracker-head">
+          <h2>Your requests</h2>
+          <div class="actions">
+            <button id="export">Export</button>
+            <label class="btn">Import <input id="import" type="file" accept="application/json" hidden /></label>
+          </div>
+        </div>
+        <p class="hint">Deadlines follow ICO guidance: one calendar month from receipt, moved to the next working day if it lands on a weekend, or three months if the company extends.</p>
+        <div id="tracker-empty" class="empty">No requests yet. Generate a letter and hit <b>Track deadline</b>.</div>
+        <ul id="tracker-list" class="tracker"></ul>
+      </div>
+    </section>
+
+    <!-- AUDIT -->
+    <section id="tab-audit" class="panel" role="tabpanel" hidden>
+      <div class="grid">
+        <div class="card">
+          <h2>Paste their reply</h2>
+          <textarea id="reply" rows="12" placeholder="Paste the company's email here…"></textarea>
+          <div class="actions">
+            <button id="run-audit" class="primary">Audit reply →</button>
+            <button id="sample-reply">Try a sample</button>
+          </div>
+        </div>
+        <div class="card">
+          <div class="score-row">
+            <div class="ring" id="score-ring" style="--p: 0"><span id="score">–</span></div>
+            <div>
+              <h2>Reply completeness</h2>
+              <p class="hint">A rules engine checks for deletion confirmation, backups, retention, third parties, ID demands and refusals. It's a guide, not legal advice.</p>
+            </div>
+          </div>
+          <ul id="findings" class="findings"></ul>
+        </div>
+      </div>
+    </section>
+  </main>
+
+  <footer>
+    Open source under MIT · <a href="https://github.com/noumxan/erasure">contribute a company</a> ·
+    Not legal advice. If a company ignores you, complain to the <a href="https://ico.org.uk/make-a-complaint/" target="_blank" rel="noopener">ICO</a>.
+  </footer>
+
+  <div id="toast" class="toast" role="status" aria-live="polite"></div>
+  <script type="module" src="app.js"></script>
+</body>
+</html>
