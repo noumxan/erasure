@@ -1,0 +1,8 @@
+id = "x"
+name = "X"
+country = "IE"
+category = "social media"
+privacy_url = "https://x.com/en/privacy"
+channels = ["web_form", "in_app"]
+aliases = ["twitter"]
+verified = false

@@ -1,0 +1,8 @@
+id = "spotify"
+name = "Spotify"
+country = "SE"
+category = "music streaming"
+privacy_url = "https://www.spotify.com/uk/legal/privacy-policy/"
+channels = ["web_form", "in_app"]
+notes = "You can download your data from the account privacy settings."
+verified = false

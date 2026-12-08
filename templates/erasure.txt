@@ -1,0 +1,23 @@
+Subject: Request for erasure of personal data (Article 17 UK GDPR)
+
+To the Data Protection Officer at {company},
+
+I am writing to ask you to erase all personal data you hold about me, under Article 17 of the UK General Data Protection Regulation (and the EU GDPR where it applies).
+
+Details to help you find my data:
+- Name: {full_name}
+- Email address(es) linked to my account: {email}
+{extra_identifiers}
+Please:
+1. Erase my personal data from your live systems and, within a reasonable period, from backups.
+2. Tell any third parties or processors you have disclosed my data to that I have asked for it to be erased (Article 19).
+3. Confirm in writing when erasure is complete, including what was deleted and where.
+4. If you are keeping any data, tell me exactly what, the legal basis for keeping it, and how long you will keep it.
+
+Under Article 12(3) you must respond without undue delay and within one month of receiving this request. I expect your response by {deadline}.
+
+If I do not receive a satisfactory response I may complain to the Information Commissioner's Office (ico.org.uk).
+
+Yours faithfully,
+{full_name}
+{date}

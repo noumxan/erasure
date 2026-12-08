@@ -1,0 +1,9 @@
+id = "meta"
+name = "Meta"
+country = "IE"
+category = "social media"
+privacy_url = "https://www.facebook.com/privacy/policy/"
+channels = ["web_form", "in_app"]
+aliases = ["facebook", "instagram", "whatsapp"]
+notes = "Account deletion is available in Accounts Centre. Use the privacy policy's contact form for data held outside your account."
+verified = false

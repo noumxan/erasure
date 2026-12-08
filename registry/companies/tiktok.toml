@@ -1,0 +1,7 @@
+id = "tiktok"
+name = "TikTok"
+country = "IE"
+category = "social media"
+privacy_url = "https://www.tiktok.com/legal/page/eea/privacy-policy/en"
+channels = ["web_form", "in_app"]
+verified = false

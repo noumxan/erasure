@@ -1,0 +1,37 @@
+[build-system]
+requires = ["setuptools>=68"]
+build-backend = "setuptools.build_meta"
+
+[project]
+name = "erasure"
+version = "0.1.0"
+description = "Exercise your GDPR rights: find companies, send erasure and access requests, track deadlines, audit replies."
+readme = "README.md"
+requires-python = ">=3.11"
+license = { text = "MIT" }
+authors = [{ name = "Noumaan Syed" }]
+keywords = ["gdpr", "privacy", "data-protection", "right-to-erasure", "dsar", "cli"]
+classifiers = [
+  "Programming Language :: Python :: 3",
+  "License :: OSI Approved :: MIT License",
+  "Environment :: Console",
+  "Topic :: Security",
+]
+dependencies = []
+
+[project.scripts]
+erasure = "erasure.cli:main"
+
+[project.urls]
+Homepage = "https://github.com/noumxan/erasure"
+Issues = "https://github.com/noumxan/erasure/issues"
+
+[tool.setuptools]
+packages = ["erasure"]
+
+[tool.ruff]
+line-length = 120
+target-version = "py311"
+
+[tool.ruff.lint]
+select = ["E", "F", "I", "B", "UP"]

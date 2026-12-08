@@ -1,0 +1,9 @@
+id = "google"
+name = "Google"
+country = "IE"
+category = "search, ads, cloud"
+privacy_url = "https://policies.google.com/privacy"
+channels = ["web_form", "in_app"]
+aliases = ["alphabet", "youtube", "gmail"]
+notes = "Most data can be deleted from your Google Account (myaccount.google.com). Use the privacy policy's contact options for anything else."
+verified = false

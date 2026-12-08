@@ -1,0 +1,8 @@
+id = "microsoft"
+name = "Microsoft"
+country = "IE"
+category = "software, cloud"
+privacy_url = "https://privacy.microsoft.com/en-gb/privacystatement"
+channels = ["web_form"]
+aliases = ["xbox", "outlook"]
+verified = false

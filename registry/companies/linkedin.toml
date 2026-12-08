@@ -1,0 +1,7 @@
+id = "linkedin"
+name = "LinkedIn"
+country = "IE"
+category = "social media, recruitment"
+privacy_url = "https://www.linkedin.com/legal/privacy-policy"
+channels = ["web_form", "in_app"]
+verified = false

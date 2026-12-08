@@ -1,0 +1,26 @@
+Subject: Subject access request (Article 15 UK GDPR)
+
+To the Data Protection Officer at {company},
+
+I am making a subject access request under Article 15 of the UK General Data Protection Regulation (and the EU GDPR where it applies).
+
+Details to help you find my data:
+- Name: {full_name}
+- Email address(es) linked to my account: {email}
+{extra_identifiers}
+Please send me:
+1. A copy of all personal data you hold about me, in a commonly used electronic format.
+2. The purposes for which you process it and the legal basis for each.
+3. The categories of personal data concerned.
+4. The recipients or categories of recipients you have disclosed it to, including any outside the UK.
+5. How long you will keep it, or the criteria used to decide that.
+6. Where you got it from, if not from me.
+7. Whether you use it for automated decision-making or profiling, and if so, meaningful information about the logic involved.
+
+Under Article 12(3) you must respond without undue delay and within one month of receiving this request. I expect your response by {deadline}.
+
+If I do not receive a satisfactory response I may complain to the Information Commissioner's Office (ico.org.uk).
+
+Yours faithfully,
+{full_name}
+{date}
